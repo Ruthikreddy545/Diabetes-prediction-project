@@ -1,0 +1,18 @@
+{
+  "best_model": "rf",
+  "best_roc_auc": 0.776,
+  "models_tried": {
+    "logreg": 0.7386666666666667,
+    "rf": 0.776
+  },
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ]
+}
